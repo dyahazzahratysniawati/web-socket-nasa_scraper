@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Smoke from the Cigar Galaxy",
+    "image_url": "https://apod.nasa.gov/apod/image/0604/m82_spitzer_f.jpg",
+    "date": "2006-04-14",
+    "explanation": "Very bright in infrared light, well-known starburst galaxy M82's popular name describes its suggestive shape seen at visible wavelengths - The Cigar G...",
+    "scraped_at": "2026-04-09 08:21"
+  },
+  {
+    "title": "On the Beach with Mars",
+    "image_url": "https://apod.nasa.gov/apod/image/1906/Fusco-BigSurKonaMWBioluminescenceMars-exif.jpg",
+    "date": "2019-06-08",
+    "explanation": "At the end of last year's northern summer, after its dazzling opposition, Mars still shone brightly in the night. The celestial beacon easily attracte...",
+    "scraped_at": "2026-04-09 08:21"
+  },
+  {
+    "title": "NGC 1360: The Robin's Egg Nebula",
+    "image_url": "https://apod.nasa.gov/apod/image/2308/ngc1360_v2.jpg",
+    "date": "2023-08-05",
+    "explanation": "This pretty nebula lies some 1,500 light-years away, its shape and color in this telescopic view reminiscent of a robin's egg. The cosmic cloud spans ...",
+    "scraped_at": "2026-04-09 08:22"
+  },
+  {
+    "title": "Hubble's Jupiter and the Shrinking Great Red Spot",
+    "image_url": "https://apod.nasa.gov/apod/image/2201/JupiterOpal_HubbleMasztalerz_1880.jpg",
+    "date": "2022-01-09",
+    "explanation": "What will become of Jupiter's Great Red Spot?  Gas giant Jupiter is the solar system's largest world with about 320 times the mass of planet Earth. Ju...",
+    "scraped_at": "2026-04-09 08:22"
+  },
+  {
+    "title": "A Crescent Earth At Midnight\r\nCredit:",
+    "image_url": "https://apod.nasa.gov/apod/image/cresearth_goes8_big.gif",
+    "date": "1996-10-06",
+    "explanation": "The Earth's northern hemisphere appears outlined as a sunlit crescent in this dramatic view from the GOES 8 satellite. The image was made near midnigh...",
+    "scraped_at": "2026-04-09 08:22"
+  },
+  {
+    "title": "Barred Spiral Galaxy NGC 1300",
+    "image_url": "https://apod.nasa.gov/apod/image/1601/ngc1300_hst_6637.jpg",
+    "date": "2016-01-09",
+    "explanation": "Big, beautiful, barred spiral galaxy NGC 1300 lies some 70 million light-years away on the banks of the constellation Eridanus. This Hubble Space Tele...",
+    "scraped_at": "2026-04-09 08:22"
+  },
+  {
+    "title": "The Large Cloud of Magellan",
+    "image_url": "https://apod.nasa.gov/apod/image/0605/lmc_whw_big.jpg",
+    "date": "2006-05-10",
+    "explanation": "Portuguese navigator Fernando de Magellan and his crew had plenty of time to study the southern sky during the first circumnavigation of planet Earth....",
+    "scraped_at": "2026-04-09 08:22"
+  }
+]
